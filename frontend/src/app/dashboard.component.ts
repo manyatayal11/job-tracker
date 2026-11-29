@@ -31,6 +31,7 @@ function emptyForm() {
       <div class="topbar">
         <h2>Welcome, {{ auth.getName() }}</h2>
         <div>
+          <button class="secondary" (click)="goAnalytics()">Analytics</button>
           <button (click)="openForm()">+ Add application</button>
           <button class="secondary" (click)="logout()">Log out</button>
         </div>
@@ -213,5 +214,8 @@ export class DashboardComponent implements OnInit {
   logout() {
     this.auth.logout();
     this.router.navigate(['/login']);
+  }
+   goAnalytics() {
+    this.router.navigate(['/analytics']);
   }
 }
