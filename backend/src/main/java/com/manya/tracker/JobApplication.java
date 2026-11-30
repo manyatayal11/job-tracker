@@ -21,6 +21,7 @@ public class JobApplication {
     private Status status = Status.APPLIED;
 
     private LocalDate appliedDate;
+    private LocalDate reminderSentOn;
     private String source;   // referral, portal, Internshala...
     private String notes;
 
